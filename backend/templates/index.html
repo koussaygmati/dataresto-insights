@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>DataResto Insights</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #4c00b0, #0e7afe);
+      color: white;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      animation: fadeIn 1s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 52px;
+      margin-bottom: 10px;
+      animation: slideIn 1s ease-in-out;
+    }
+
+    @keyframes slideIn {
+      from { transform: scale(0.95); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    h1 span {
+      color: #ffcc00;
+    }
+
+    p {
+      font-size: 18px;
+      max-width: 650px;
+      text-align: center;
+      margin-bottom: 35px;
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    .btn {
+      padding: 12px 30px;
+      margin: 12px;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .btn-red {
+      background-color: #ff3c3c;
+      color: white;
+    }
+
+    .btn-white {
+      background-color: white;
+      color: #4c00b0;
+    }
+
+    .btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 15px rgba(255,255,255,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Data<span>Resto</span> Insights</h1>
+  <p>💡 Analyse et prévision des ventes pour une meilleure prise de décision dans votre restaurant.</p>
+
+  <button class="btn btn-red" onclick="window.location.href='/login'">Connexion Admin</button>
+  <button class="btn btn-white" onclick="window.location.href='/formulaire'">Nouvelle Vente</button>
+
+</body>
+</html>

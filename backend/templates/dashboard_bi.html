@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard d'analyse - DataResto Insights</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #4c00b0, #0e7afe);
+      color: white;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .btn-retour {
+      align-self: flex-start;
+      background-color: #ff3c3c;
+      color: white;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-size: 16px;
+      margin-bottom: 30px;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .btn-retour:hover {
+      background-color: #e60000;
+      transform: scale(1.05);
+    }
+
+    h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      animation: slideIn 1s ease-out;
+      text-align: center;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    }
+
+    @keyframes slideIn {
+      0% { transform: translateY(-30px); opacity: 0; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+
+    .dashboard-container {
+      width: 100%;
+      max-width: 1200px;
+      height: 80vh;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="/dashboard" class="btn-retour">← Retour</a>
+
+  <h2>📊 Dashboard d’analyse et ventes du restaurant</h2>
+
+  <div class="dashboard-container">
+    <iframe 
+      src="https://app.powerbi.com/view?r=eyJrIjoiMWIwODA4NGQtOGExOS00NWEwLWE0MjctOTA5ZDcwYzg1Yjc2IiwidCI6ImRiZDY2NjRkLTRlYjktNDZlYi05OWQ4LTVjNDNiYTE1M2M2MSIsImMiOjl9" 
+      allowfullscreen="true">
+    </iframe>
+  </div>
+
+</body>
+</html>

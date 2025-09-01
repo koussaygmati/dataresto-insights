@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Connexion Admin - DataResto Insights</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #4c00b0, #0e7afe);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    form {
+      background: rgba(255,255,255,0.1);
+      padding: 30px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin: 10px 0;
+      border-radius: 6px;
+      border: none;
+      font-size: 16px;
+    }
+    button {
+      background: #ff3c3c;
+      color: white;
+      padding: 10px;
+      border: none;
+      width: 100%;
+      border-radius: 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .error {
+      color: #ffcccc;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<form method="POST">
+  <h2>🔐 Connexion Admin</h2>
+  <input type="text" name="username" placeholder="Nom d'utilisateur" required>
+  <input type="password" name="password" placeholder="Mot de passe" required>
+  <button type="submit">Se connecter</button>
+  {% if error %}
+    <p class="error">{{ error }}</p>
+  {% endif %}
+</form>
+
+</body>
+</html>

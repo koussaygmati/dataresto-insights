@@ -1,0 +1,10 @@
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.sqlite3
+*.db
+*.csv
+*.ipynb_checkpoints
